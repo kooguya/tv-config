@@ -1,10 +1,7 @@
 {
   "headers": [
     {
-      "host": "hlsztemgsplive.miguvideo.com",
-      "header": {
-        "User-Agent": "bingcha/1.1 (mianfeifenxiang) "
-      }
+      "User-Agent": "bingcha/1.1 (mianfeifenxiang)"
     }
   ],
   "ads": [
@@ -17,7 +14,7 @@
       "playerType": 2,
       "name": "直播电视IPV4",
       "type": 0,
-      "url": " https://live.zbds.top/tv/iptv4.txt"
+      "url": "https://live.zbds.top/tv/iptv4.txt"
     },
     {
       "playerType": 2,
@@ -25,7 +22,7 @@
       "type": 0,
       "url": "https://www.iyouhun.com/tv/zb"
     },
-     {
+    {
       "playerType": 2,
       "name": "freetv",
       "type": 0,
@@ -58,8 +55,8 @@
   ],
   "hosts": [
     "fiizvfck.top=cmcc.vvvv.ee",
-    "sub.ottiptv.cc=cmcc.vvvv.ee"
-     "hlsztemgsplive.miguvideo.com=hlsztemgsplive.miguvideo.com.b.cdn.chinamobile.com",
+    "sub.ottiptv.cc=cmcc.vvvv.ee",
+    "hlsztemgsplive.miguvideo.com=hlsztemgsplive.miguvideo.com.b.cdn.chinamobile.com",
     "push-rtmp-hs-spe-f5.douyincdn.com=source-fcdn-spe-push.s.bytefcdn.com",
     "cdn9.163189.xyz=gcore.jsdelivr.net",
     "cache.ott.fifalive.itv.cmvideo.cn=cache.ott.fifalive.itv.cmvideo.cn.e.cdn.chinamobile.com",
@@ -75,14 +72,15 @@
       "key": "Douban",
       "searchable": 0
     },
-     {
+    {
       "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69",
       "name": "🐼┃肥猫┃APP",
       "api": "csp_AppQi",
       "type": 3,
-      "key": "肥猫"
+      "key": "肥猫",
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58"
     },
-      {
+    {
       "ext": {
         "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
         "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
@@ -97,14 +95,16 @@
       "name": "🍚┃干饭┃APP",
       "api": "csp_AppDrama2",
       "type": 3,
-      "key": "干饭"
+      "key": "干饭",
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58"
     },
-  {
+    {
       "ext": "https://m.vv3nwjk.com",
       "name": "🥇️┃金牌┃影视",
       "api": "csp_Jpys",
       "type": 3,
-      "key": "csp_Jpys"
+      "key": "csp_Jpys",
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58"
     },
     {
       "filterable": 1,
@@ -112,9 +112,10 @@
       "api": "csp_Gulu",
       "type": 3,
       "key": "咕噜",
-      "searchable": 1
+      "searchable": 1,
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58"
     },
-     {
+    {
       "ext": {
         "cookie": "",
         "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt"
@@ -127,13 +128,15 @@
       },
       "api": "csp_Bili",
       "type": 3,
-      "key": "csp_Bili"
+      "key": "csp_Bili",
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58"
     },
-  {
+    {
       "name": "🦆┃天鹅┃APP",
       "api": "csp_AppTe",
       "type": 3,
-      "key": "白天鹅"
+      "key": "白天鹅",
+      "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58"
     },
     {
       "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
@@ -155,7 +158,6 @@
       "key": "Wexconfig",
       "searchable": 0
     },
-     
     {
       "name": "💓花卷┃4K💓‍",
       "changeable": 0,
@@ -528,8 +530,8 @@
       "type": 3,
       "key": "SportAiWwe",
       "searchable": 1
-    },
-    ],
+    }
+  ],
   "rules": [
     {
       "hosts": [
@@ -549,7 +551,14 @@
         "uhibo.com",
         ".*boku.*",
         ".*nivod.*",
-        ".*ulivetv.*"
+        ".*ulivetv.*",
+        "lz",
+        "vip.lz",
+        "v.cdnlz",
+        "hd.lz",
+        "ffzy",
+        "vip.ffzy",
+        "hd.ffzy"
       ],
       "name": "proxy"
     },
