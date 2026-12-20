@@ -308,22 +308,6 @@
       "searchable": 1
     },
     {
-      "name": "🐯‍虎牙┃直播🐯‍",
-      "changeable": 0,
-      "api": "csp_LiveAiHuYaGuard",
-      "type": 3,
-      "key": "LiveAiHuYa",
-      "searchable": 1
-    },
-    {
-      "name": "🐳斗鱼┃直播🐳",
-      "changeable": 0,
-      "api": "csp_LiveAiDouYuGuard",
-      "type": 3,
-      "key": "LiveAiDouYu",
-      "searchable": 1
-    },
-    {
       "name": "🍉漫短┃小红🍉",
       "changeable": 0,
       "api": "csp_ManJuAiHongGuoGuard",
