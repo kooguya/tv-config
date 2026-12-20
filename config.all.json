@@ -59,6 +59,11 @@
   "hosts": [
     "fiizvfck.top=cmcc.vvvv.ee",
     "sub.ottiptv.cc=cmcc.vvvv.ee"
+     "hlsztemgsplive.miguvideo.com=hlsztemgsplive.miguvideo.com.b.cdn.chinamobile.com",
+    "push-rtmp-hs-spe-f5.douyincdn.com=source-fcdn-spe-push.s.bytefcdn.com",
+    "cdn9.163189.xyz=gcore.jsdelivr.net",
+    "cache.ott.fifalive.itv.cmvideo.cn=cache.ott.fifalive.itv.cmvideo.cn.e.cdn.chinamobile.com",
+    "studentlive.migucloud.com=base-v4v6-miguvideo.e.cdn.chinamobile.com"
   ],
   "sites": [
     {
@@ -70,27 +75,7 @@
       "key": "Douban",
       "searchable": 0
     },
-    {
-      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-      "filterable": 0,
-      "name": "🐮【更新日期:20261219】🐮",
-      "api": "csp_NewDouBanGuard",
-      "type": 3,
-      "key": "Doubanaaaa",
-      "searchable": 0
-    },
-    {
-      "name": "🐮配置┃中心🐮",
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      },
-      "api": "csp_PanConfigGuard",
-      "type": 3,
-      "key": "Wexconfig",
-      "searchable": 0
-    },
-      {
+     {
       "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69",
       "name": "🐼┃肥猫┃APP",
       "api": "csp_AppQi",
@@ -150,6 +135,27 @@
       "type": 3,
       "key": "白天鹅"
     },
+    {
+      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
+      "filterable": 0,
+      "name": "🐮【更新日期:20261219】🐮",
+      "api": "csp_NewDouBanGuard",
+      "type": 3,
+      "key": "Doubanaaaa",
+      "searchable": 0
+    },
+    {
+      "name": "🐮配置┃中心🐮",
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      },
+      "api": "csp_PanConfigGuard",
+      "type": 3,
+      "key": "Wexconfig",
+      "searchable": 0
+    },
+     
     {
       "name": "💓花卷┃4K💓‍",
       "changeable": 0,
