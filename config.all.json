@@ -90,6 +90,66 @@
       "key": "Wexconfig",
       "searchable": 0
     },
+      {
+      "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69",
+      "name": "🐼┃肥猫┃APP",
+      "api": "csp_AppQi",
+      "type": 3,
+      "key": "肥猫"
+    },
+      {
+      "ext": {
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "appName": "小苹果",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "host": "",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "decrypt": "0",
+        "pkg": "com.juechufsh.android.xpg1",
+        "version": "1.0.0.3"
+      },
+      "name": "🍚┃干饭┃APP",
+      "api": "csp_AppDrama2",
+      "type": 3,
+      "key": "干饭"
+    },
+  {
+      "ext": "https://m.vv3nwjk.com",
+      "name": "🥇️┃金牌┃影视",
+      "api": "csp_Jpys",
+      "type": 3,
+      "key": "csp_Jpys"
+    },
+    {
+      "filterable": 1,
+      "name": "🕊┃︎咕噜┃APP",
+      "api": "csp_Gulu",
+      "type": 3,
+      "key": "咕噜",
+      "searchable": 1
+    },
+     {
+      "ext": {
+        "cookie": "",
+        "json": "https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt"
+      },
+      "playerType": 2,
+      "name": "🅱┃️哔哩┃合集",
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "api": "csp_Bili",
+      "type": 3,
+      "key": "csp_Bili"
+    },
+  {
+      "name": "🦆┃天鹅┃APP",
+      "api": "csp_AppTe",
+      "type": 3,
+      "key": "白天鹅"
+    },
     {
       "name": "💓花卷┃4K💓‍",
       "changeable": 0,
