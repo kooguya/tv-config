@@ -15,15 +15,21 @@
   "lives": [
     {
       "playerType": 2,
-      "name": "Supprise",
+      "name": "直播电视IPV4",
       "type": 0,
-      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt"
+      "url": "live.zbds.top"
     },
     {
       "playerType": 2,
-      "name": "Kimentanm",
+      "name": "游魂直播源",
       "type": 0,
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+      "url": "www.iyouhun.com"
+    },
+     {
+      "playerType": 2,
+      "name": "freetv",
+      "type": 0,
+      "url": "freetv.us.ci"
     },
     {
       "playerType": 2,
